@@ -1,2 +1,6 @@
 
 Sarvagya Singhai
+
+Enrollment Number: BTAI25O1120
+
+Today I learned about Git, GitHub, commits, branches, and pull requests.
